@@ -37,8 +37,8 @@ snowflake/
 
 1. **Clone and Setup**
    ```bash
-   git clone <your-repo-url>
-   cd snowflake
+   git clone https://github.com/engomaressam/snowflake.tasty.git
+   cd snowflake.tasty
    pip install -r requirements.txt
    ```
 
@@ -122,5 +122,3 @@ This repository demonstrates:
 - Database operations
 - SQL query execution
 - Best practices for credential management
-
-Ready for GitHub publication!
