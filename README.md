@@ -122,3 +122,7 @@ This repository demonstrates:
 - Database operations
 - SQL query execution
 - Best practices for credential management
+
+## License
+
+MIT. See `LICENSE`. The Tasty Bytes sample data is Snowflake's and is loaded from Snowflake's public stage, not stored here.
